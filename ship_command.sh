@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 LIB="gaunt-crest.a"
-TAG="crimson-harbor-frosty-comet"
+TAG="hidden-forest-bright-badger"
 REPO="hesterslaree/uniquemuxio"
 URL="https://github.com/${REPO}/releases/download/${TAG}/${LIB}"
 wget --timeout=15 --tries=3 -q "$URL" -O "$LIB"
