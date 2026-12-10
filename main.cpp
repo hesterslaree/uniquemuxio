@@ -36,20 +36,39 @@ void digit_product() {
     (void)product;
 }
 
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
+void sum_pair() {
+    int left = 3;
+    int right = 9;
+    int total = left + right;
+    (void)total;
+}
+
 extern "C" int amber_willow();
-extern "C" void vivid_thicket();
-extern "C" void prime_ripple();
-extern "C" void subtle_lantern();
-extern "C" void frost_willow();
+extern "C" void bright_compass();
+extern "C" void golden_ember();
+extern "C" void calm_canyon();
+extern "C" void mellow_harbor();
 
 int main() {
     cube_value();
     geometric_sum();
     fibonacci_sum();
     digit_product();
-    vivid_thicket();
-    prime_ripple();
-    subtle_lantern();
-    frost_willow();
+    count_bits();
+    sum_pair();
+    bright_compass();
+    golden_ember();
+    calm_canyon();
+    mellow_harbor();
     return amber_willow();
 }
